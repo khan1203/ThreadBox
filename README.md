@@ -1,4 +1,4 @@
-# URL Shortener (FastAPI + MongoDB)
+# ThreadBox REST API (FastAPI + MongoDB)
 
 A simple URL shortener backend.
 
